@@ -1,0 +1,33 @@
+body {
+    text-align: center;
+    background: skyblue;
+    font-family: Arial;
+}
+
+#info {
+    margin: 10px;
+    font-size: 18px;
+}
+
+#gameArea {
+    width: 400px;
+    height: 500px;
+    margin: auto;
+    background: white;
+    border: 2px solid black;
+    position: relative;
+    overflow: hidden;
+}
+
+#basket {
+    width: 80px;
+    position: absolute;
+    bottom: 10px;
+    left: 160px;
+}
+
+#fruit {
+    width: 40px;
+    position: absolute;
+    top: 0;
+}
